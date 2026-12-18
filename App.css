@@ -1,0 +1,460 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600&display=swap');
+
+/* =================================
+   MARÉ — IDENTIDADE VISUAL
+   Coastal Editorial
+================================= */
+
+:root {
+  --areia: #BD873C;
+  --areia-clara: #E9D5AD;
+  --creme: #F6F0E3;
+  --azul: #174F61;
+  --azul-claro: #A9C5C5;
+  --terracota: #A86D49;
+  --texto: #45585A;
+  --branco: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: var(--creme);
+  color: var(--texto);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--azul);
+  color: var(--branco);
+}
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+.header {
+  width: 100%;
+  min-height: 90px;
+  padding: 20px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--creme);
+  border-bottom: 1px solid var(--areia-clara);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: var(--azul);
+  font-family: "Dancing Script", cursive;
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.menu a {
+  color: var(--azul);
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: var(--areia);
+  bottom: -7px;
+  left: 0;
+  transition: width 0.3s;
+}
+
+.menu a:hover {
+  color: var(--areia);
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+/* =================================
+   BARRA DE PESQUISA
+================================= */
+
+.barra-pesquisa {
+  flex: 1;
+  max-width: 340px;
+  padding: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+}
+
+.barra-pesquisa input {
+  width: 100%;
+  padding: 12px 20px;
+  border: 1px solid var(--azul-claro);
+  border-radius: 30px;
+  background: #DCEAEA;
+  color: var(--azul);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.barra-pesquisa input::placeholder {
+  color: #66878B;
+}
+
+.barra-pesquisa input:focus {
+  background: var(--branco);
+  border-color: var(--azul);
+  box-shadow: 0 3px 12px rgba(23, 79, 97, 0.10);
+}
+
+/* =================================
+   SEÇÕES GERAIS
+================================= */
+
+section {
+  padding: 100px 9%;
+  text-align: center;
+}
+
+section h2 {
+  color: var(--azul);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: normal;
+  margin-bottom: 22px;
+  line-height: 1.2;
+}
+
+section p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--texto);
+}
+
+.subtitulo {
+  display: block;
+  color: var(--terracota);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+/* =================================
+   SOBRE
+================================= */
+
+#sobre {
+  background: var(--azul);
+  padding: 115px 15%;
+  position: relative;
+}
+
+#sobre h2 {
+  color: var(--creme);
+}
+
+#sobre p {
+  color: #E5E9E3;
+  max-width: 760px;
+  margin: auto;
+}
+
+#sobre::after {
+  content: "MARÉ";
+  display: block;
+  color: rgba(255,255,255,0.08);
+  font-size: clamp(55px, 12vw, 130px);
+  font-weight: bold;
+  letter-spacing: 15px;
+  margin-top: 35px;
+}
+
+/* =================================
+   COLEÇÃO
+================================= */
+
+#colecao {
+  background: var(--creme);
+}
+
+.introducao {
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.produto {
+  background: #EEE4D1;
+  padding: 42px 32px;
+  text-align: left;
+  border-bottom: 3px solid var(--areia);
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+
+.produto:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(23,79,97,0.10);
+}
+
+.numero {
+  color: var(--areia);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.produto h3 {
+  color: var(--azul);
+  font-size: 32px;
+  font-weight: normal;
+  margin: 20px 0 8px;
+}
+
+.tipo {
+  display: block;
+  color: var(--terracota);
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.produto p {
+  font-size: 15px;
+}
+
+/* =================================
+   PRODUTOS DO JSON
+================================= */
+
+.colecao-produtos {
+  max-width: 1000px;
+  margin: 35px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  text-align: left;
+}
+
+.colecao-produtos article {
+  background: #EEE4D1;
+  padding: 42px 32px;
+  border-bottom: 3px solid var(--areia);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.colecao-produtos article:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(23,79,97,0.10);
+}
+
+.colecao-produtos article h3 {
+  color: var(--azul);
+  font-size: 32px;
+  font-weight: normal;
+  margin: 20px 0 8px;
+}
+
+.colecao-produtos article p {
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+/* =================================
+   GALERIA
+================================= */
+
+#galeria {
+  background: #E7E9DF;
+}
+
+#galeria > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 45px auto 0;
+}
+
+#galeria img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: contain;
+  padding: 16px;
+  background: var(--creme);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+#galeria img:hover {
+  transform: scale(1.025);
+  box-shadow: 0 15px 35px rgba(23,79,97,0.13);
+}
+
+/* =================================
+   CONTATO
+================================= */
+
+#contato {
+  background: var(--creme);
+}
+
+#contato > div {
+  max-width: 700px;
+  margin: 40px auto 0;
+  padding: 45px;
+  background: #EEE4D1;
+  border-top: 3px solid var(--areia);
+}
+
+#contato h3 {
+  font-size: 21px;
+  font-weight: normal;
+  color: var(--azul);
+  margin-bottom: 35px;
+}
+
+#contato h2 {
+  font-size: 27px;
+}
+
+#contato h1 {
+  color: var(--terracota);
+  font-size: 17px;
+  font-weight: normal;
+  margin: 25px 0 5px;
+}
+
+#contato p {
+  font-size: 15px;
+}
+
+/* =================================
+   RODAPÉ
+================================= */
+
+footer {
+  background: var(--azul);
+  color: var(--creme);
+  text-align: center;
+  padding: 65px 20px;
+  border-top: 5px solid var(--areia);
+}
+
+footer h3 {
+  font-size: 38px;
+  letter-spacing: 8px;
+  color: var(--areia-clara);
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: #E7E9DF;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 750px) {
+
+  .header {
+    flex-direction: column;
+    gap: 22px;
+    padding: 22px 15px;
+  }
+
+  .logo {
+    font-size: 42px;
+  }
+
+  .menu {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 17px 20px;
+  }
+
+  .menu a {
+    font-size: 11px;
+  }
+
+  section {
+    padding: 70px 7%;
+  }
+
+  #sobre {
+    padding: 80px 8%;
+  }
+
+  .produtos,
+  .colecao-produtos {
+    grid-template-columns: 1fr;
+  }
+
+  .produto {
+    padding: 32px 25px;
+  }
+
+  #galeria > div {
+    grid-template-columns: 1fr;
+  }
+
+  #galeria img {
+    height: 360px;
+  }
+
+  #contato > div {
+    padding: 30px 20px;
+  }
+
+  footer {
+    padding: 45px 18px;
+  }
+}
+.barra-pesquisa {
+  width: 100%;
+  max-width: 400px;
+}
