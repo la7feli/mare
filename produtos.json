@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "nome": "Café",
+    "categoria": "Regata",
+    "descricao": "Regata leve e versátil, inspirada nos tons quentes do café brasileiro."
+  },
+  {
+    "id": 2,
+    "nome": "Carioca",
+    "categoria": "Blusa Cropped",
+    "descricao": "Blusa descontraída, inspirada no estilo leve do litoral carioca."
+  },
+  {
+    "id": 3,
+    "nome": "Guaraná",
+    "categoria": "Saia Midi",
+    "descricao": "Saia confortável, inspirada nas cores da natureza brasileira."
+  },
+  {
+    "id": 4,
+    "nome": "Água de Coco",
+    "categoria": "Blusa Transparente",
+    "descricao": "Blusa delicada, inspirada na brisa do litoral brasileiro."
+  }
+]
